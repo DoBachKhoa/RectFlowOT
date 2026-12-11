@@ -7,7 +7,7 @@ Demo code.
 In this folder: 
 
 ```
-c++ -O3 -o main main.cpp flow.cpp-I.
+c++ -O3 -o main main.cpp flow.cpp -I.
 ```
 
 Running this example should produce an `outAdvectedBNOT.svg` file with the stippling of the image `lionOrigami.bmp`.
